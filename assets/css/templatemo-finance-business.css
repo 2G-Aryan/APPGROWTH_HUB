@@ -64,7 +64,7 @@ a.border-button {
 
 a.border-button:hover {
 	background-color: #fff;
-	color: #a4c639;
+	color: orangered;
 }
 
 .section-heading {
@@ -269,8 +269,7 @@ header .navbar {
 	color: #EF8700!important;
 }
 .navbar .navbar-brand {
-	float: 	left;
-	margin-top: 12px;
+		float: 	left;
 	outline: none;
 }
 .navbar .navbar-brand h2 {
@@ -855,7 +854,7 @@ ul.slick-dots {
 
 .callback-form .contact-form button.border-button:hover {
 	background-color: #fff;
-	color: #a4c639;
+	color: #EF8700;
 }
 
 .contact-us .contact-form button.filled-button {
@@ -1073,7 +1072,7 @@ footer .contact-form button.filled-button:hover {
 
 .page-heading {
 	text-align: center;
-	background-image: linear-gradient(to right, #1e1e1eb5, #1e1e1eb3),  url(../imgs/aboutbanner.webp);
+	background-image: linear-gradient(to right, #1e1e1eb5, #1e1e1eb3),  url(../imgs/A1.png);
 	background-position: center center;
 	background-repeat: no-repeat;
 	background-size: cover;
@@ -1319,8 +1318,8 @@ footer .contact-form button.filled-button:hover {
 @media (max-width: 992px) {
 	.navbar .navbar-brand {
 		position: absolute;
-		left: 30px;
-		top: 10px;
+		left: 50px;
+		/* top: 10px; */
 	}
 	.navbar .navbar-brand {
 		width: auto;
@@ -1353,7 +1352,7 @@ footer .contact-form button.filled-button:hover {
 	.navbar .navbar-nav .nav-link.current,
 	.navbar .navbar-nav .nav-link.show,
 	.navbar .navbar-nav .show>.nav-link {
-		color: #a4c639!important;
+		color: #EF8700!important;
 		border-bottom: none!important;
 	}
 }
